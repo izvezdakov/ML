@@ -4,7 +4,7 @@ ___
 
 part 1:
 hw08/main_notebook.ipynb
-hw08/ipynb
+hw08/modules.ipynb
 
 part 2:
 lab02_part2_overfitting.ipynb
